@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below, and cite the dataset listed in the README."
+title: "uf-trust: forecasting ultrafiltration fouling on field data, and knowing when to trust the forecast"
+authors:
+  - family-names: Dallakoti
+    given-names: Supreme
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/elSupremoo/uf-trust"
+keywords:
+  - ultrafiltration
+  - membrane fouling
+  - seawater desalination
+  - conformal prediction
+  - time series forecasting

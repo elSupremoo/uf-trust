@@ -1,0 +1,47 @@
+{
+  "horizons_h": [
+    6,
+    24,
+    72
+  ],
+  "alpha": 0.1,
+  "seed": 0,
+  "forward_folds": [
+    [
+      "2014-03-01",
+      "2014-06-01"
+    ],
+    [
+      "2014-06-01",
+      "2014-10-01"
+    ],
+    [
+      "2015-01-01",
+      "2015-04-15"
+    ]
+  ],
+  "hgb": {
+    "max_iter": 400,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 40,
+    "l2_regularization": 1.0,
+    "random_state": 0
+  },
+  "features": [
+    "level",
+    "level_6h_ago_delta",
+    "level_24h_ago_delta",
+    "slope_6h",
+    "slope_24h",
+    "age_h",
+    "temp_c_1h",
+    "temp_change_24h",
+    "flow_gpm_1h",
+    "turbidity_1h",
+    "within_rise_6h",
+    "bw_duration_6h",
+    "duration_1h",
+    "hour"
+  ]
+}
